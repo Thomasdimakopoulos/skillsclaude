@@ -13,6 +13,8 @@ from pathlib import Path
 from openpyxl import load_workbook
 
 
+import utils.transport
+import utils.session
 def setup_libreoffice_macro():
     """Setup LibreOffice macro for recalculation if not already configured"""
     if platform.system() == 'Darwin':
